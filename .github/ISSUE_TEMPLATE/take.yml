@@ -1,0 +1,23 @@
+name: Submit a take
+description: Send in a bold public prediction about AI
+title: "Take: "
+labels: ["take"]
+body:
+  - type: input
+    id: expert
+    attributes: {label: Who said it, description: Full name}
+    validations: {required: true}
+  - type: textarea
+    id: quote
+    attributes: {label: Their exact words, description: Copy the words exactly as they said or wrote them}
+    validations: {required: true}
+  - type: input
+    id: url
+    attributes: {label: Link to the original post or article, placeholder: "https://"}
+    validations: {required: true}
+  - type: input
+    id: posted
+    attributes: {label: When they said it, placeholder: "YYYY-MM-DD"}
+  - type: input
+    id: incentive
+    attributes: {label: What they stand to gain (optional), description: "e.g. runs an AI company, invests in AI, sells a course"}

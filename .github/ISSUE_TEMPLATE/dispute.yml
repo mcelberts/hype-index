@@ -1,0 +1,13 @@
+name: Dispute or correction
+description: Report a wrong quote, score, link or verdict
+title: "Correction: "
+labels: ["dispute"]
+body:
+  - type: input
+    id: which
+    attributes: {label: Which take, description: Name and the start of the quote}
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes: {label: What is wrong, description: Include a source link if you have one}
+    validations: {required: true}
