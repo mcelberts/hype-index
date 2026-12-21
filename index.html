@@ -82,7 +82,7 @@ textarea{min-height:120px;resize:vertical}
 .receipt{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
 .receipt q{flex:999 1 320px;font-weight:600}
 .note{font-size:14px;color:var(--mute);margin-top:10px}
-#preview{grid-column:1/-1}
+.formbox{background:#fff;border:2px solid var(--ink);margin-top:20px}.formbox iframe{display:block;width:100%;height:1650px;border:0}
 @media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;font-size:13px;color:var(--mute)}.stack td:empty{display:none}td.rank{width:auto}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -118,12 +118,9 @@ textarea{min-height:120px;resize:vertical}
 </div></section>
 
 <section class="band" id="submit" style="padding-top:0"><div class="wrap">
-<div class="sechead"><h2>Submit a take</h2><span class="small">Seen a wild AI prediction? Send it in.</span></div>
-<div class="spot" style="margin-top:20px;display:grid;gap:14px">
-<p style="margin:0;font-size:18px">Send the exact words, who said them, and a link to the original post or article. We check every submission against its source before it goes on the board.</p>
-<div class="seg"><a class="btn solid" id="submit-link" href="https://github.com/mcelberts/hype-index/issues/new?template=take.yml">Submit a take</a></div>
-<p class="small" style="margin:0">Think a score or a receipt is wrong? <a href="https://github.com/mcelberts/hype-index/issues/new?template=dispute.yml">Dispute it here</a>. We correct mistakes in public.</p>
-</div>
+<div class="sechead"><h2>Submit a take</h2><span class="small">Seen a wild AI prediction, or spotted a mistake? Tell us.</span></div>
+<div class="formbox"><iframe src="https://docs.google.com/forms/d/e/1FAIpQLSd9qtXW1eseZI7hbdEI6ZqIiwkjBS49VjTGOsQqAq4IuBJl8A/viewform?embedded=true" title="Submit a take or a correction" loading="lazy">Loading the form…</iframe></div>
+<p class="small">Form not showing? <a href="https://docs.google.com/forms/d/e/1FAIpQLSd9qtXW1eseZI7hbdEI6ZqIiwkjBS49VjTGOsQqAq4IuBJl8A/viewform" target="_blank" rel="noopener">Open it in a new tab</a>. We check every submission against its source before it goes on the board.</p>
 </div></section>
 
 <section class="band dark" id="how"><div class="wrap how">
@@ -137,7 +134,7 @@ textarea{min-height:120px;resize:vertical}
 
 <footer class="band" style="border-top:3px solid var(--ink)"><div class="wrap bar small">
 <span>Every quote links to its source. Scores rate the claim, never the person. Updated daily. <span id="updated"></span></span>
-<a href="https://github.com/mcelberts/hype-index/issues/new?template=dispute.yml">Report a mistake</a>
+<a href="#submit">Report a mistake</a>
 </div></footer>
 
 <script>
