@@ -129,7 +129,7 @@ textarea{min-height:120px;resize:vertical}
 <div><span class="pct">30%</span><p><b>Timeline</b></p><p class="small">A huge change in a short window scores higher.</p></div>
 <div><span class="pct">25%</span><p><b>Evidence gap</b></p><p class="small">How far the claim runs past any data it cites.</p></div>
 <div><span class="pct">15%</span><p><b>Reach</b></p><p class="small">Louder claims, seen by more people, count more.</p></div>
-<div><span class="pct">Hit rate</span><p><b>The receipts</b></p><p class="small">Share of resolved predictions that came true. Pending ones don't count.</p></div>
+<div><span class="pct">Hit rate</span><p><b>The receipts</b></p><p class="small">Each prediction is judged against a test written down when it goes on the board. Hit rate is the share of judged predictions that came true; pending ones don't count.</p></div>
 </div></section>
 
 <footer class="band" style="border-top:3px solid var(--ink)"><div class="wrap bar small">
@@ -169,6 +169,7 @@ function card(t){
 <div><span class="tag inc">${esc(INC[t.incentive]||INC.unknown)}</span>${t.incentiveNote?`<span class="small"> ${esc(t.incentiveNote)}</span>`:''}</div>
 ${meters(t)}
 ${t.why?`<p class="why">${esc(t.why)}</p>`:''}
+${t.criteria?`<p class="why"><b>How we'll judge it:</b> ${esc(t.criteria)}</p>`:''}
 ${t.resolutionNote?`<p class="why"><b>Verdict:</b> ${esc(t.resolutionNote)}</p>`:''}
 <div class="foot"><span class="score">${Math.round(t.hype||0)}</span>${statusChip(t)}${u?`<a href="${esc(u)}" target="_blank" rel="noopener">Source</a>`:''}</div>
 </article>`}

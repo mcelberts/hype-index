@@ -21,7 +21,8 @@
    "status": "pending",
    "t": 98,
    "url": "https://decrypt.co/355532/elon-musk-predicts-ai-outpace-human-intelligence-this-year",
-   "why": "A world-changing leap inside eleven months, said on the biggest stage, softened only by \"might.\""
+   "why": "A world-changing leap inside eleven months, said on the biggest stage, softened only by \"might.\"",
+   "criteria": "Came true if, by Dec 31, 2026, independent experts broadly agree a public AI system beats the best human in essentially every field. Missed if credible year-end assessments still show top human experts ahead in major fields."
   },
   {
    "id": "suleyman-white-collar-18-months-20260213",
@@ -43,7 +44,8 @@
    "status": "pending",
    "t": 92,
    "url": "https://fortune.com/2026/02/13/when-will-ai-kill-white-collar-office-jobs-18-months-microsoft-mustafa-suleyman/",
-   "why": "Says nearly all office work is automated within 18 months, with no evidence offered for that pace."
+   "why": "Says nearly all office work is automated within 18 months, with no evidence offered for that pace.",
+   "criteria": "Came true if, by Aug 13, 2027, credible data (government labor statistics or major employer reports) show most white-collar computer tasks, such as legal, accounting, project management and marketing work, are done by AI with no human doing the work. Missed if most such tasks still need people."
   },
   {
    "id": "suleyman-as-good-as-us-20261218",
@@ -65,7 +67,8 @@
    "status": "pending",
    "t": 85,
    "url": "https://www.ibtimes.co.uk/microsoft-ai-chief-predicts-human-level-skills-2027-1839568",
-   "why": "Human-level AI within a year, stated as an expectation rather than a possibility."
+   "why": "Human-level AI within a year, stated as an expectation rather than a possibility.",
+   "criteria": "Came true if, by Nov 30, 2027, leading AI models match human experts on most professional tasks in independent tests of real work. Missed if experts still clearly outperform them on most professional tasks."
   },
   {
    "id": "yang-millions-white-collar-20260225",
@@ -87,7 +90,8 @@
    "status": "pending",
    "t": 85,
    "url": "https://www.instagram.com/p/DVBrjjXjnyt/",
-   "why": "A specific, near-term, large-scale job-loss call stated as belief rather than evidence."
+   "why": "A specific, near-term, large-scale job-loss call stated as belief rather than evidence.",
+   "criteria": "Came true if, by Aug 25, 2027, official labor data or credible reporting attributes at least 2 million U.S. white-collar job losses to AI. Missed if documented AI-related losses stay below that."
   },
   {
    "id": "amodei-software-engineers-20260121",
@@ -109,7 +113,8 @@
    "status": "pending",
    "t": 92,
    "url": "https://www.entrepreneur.com/business-news/ai-ceo-says-software-engineers-could-be-replaced-in-months/502087",
-   "why": "Most of a whole profession automated within a year, hedged with \"could.\" Bracketed words are the reporter's paraphrase."
+   "why": "Most of a whole profession automated within a year, hedged with \"could.\" Bracketed words are the reporter's paraphrase.",
+   "criteria": "Came true if, by Jan 21, 2027, independent tests show AI can do most of a typical software engineer's work end to end, and major employers report needing far fewer engineers as a result. Missed if engineers still do most of the work."
   },
   {
    "id": "khosla-80-percent-jobs-20260306",
@@ -131,7 +136,8 @@
    "status": "pending",
    "t": 60,
    "url": "https://fortune.com/2026/03/06/vinod-khosla-predicts-80-percent-of-jobs-done-by-ai-15-trillion-of-gdp-going-away/",
-   "why": "A precise, sweeping share of all jobs, stated with certainty four years out."
+   "why": "A precise, sweeping share of all jobs, stated with certainty four years out.",
+   "criteria": "Came true if, by Dec 31, 2030, credible independent studies find AI capable of doing at least 80% of jobs (capability, not adoption). Missed if such studies put the share clearly lower."
   },
   {
    "id": "clark-10x-next-year-20261218",
@@ -153,7 +159,8 @@
    "status": "pending",
    "t": 70,
    "url": "https://newsweek.com/ai-leaders-make-their-2027-predictions-what-to-expect-12839404",
-   "why": "A confident tenfold acceleration with no measure of what \"10 times\" means."
+   "why": "A confident tenfold acceleration with no measure of what \"10 times\" means.",
+   "criteria": "Hard to measure. Came true if independent year-end reviews of 2027 judge AI progress (capability gains, adoption, impact) to be several times larger than 2026's. Missed if 2027 is judged similar to or slower than 2026."
   },
   {
    "id": "altman-superintelligence-couple-years-20260219",
@@ -175,7 +182,8 @@
    "status": "pending",
    "t": 80,
    "url": "https://fortune.com/2026/02/19/sam-altman-openai-ceo-ai-white-collar-jobs-ceo-executives/",
-   "why": "Superintelligence in about two years, hedged with \"may\" and \"early versions.\""
+   "why": "Superintelligence in about two years, hedged with \"may\" and \"early versions.\"",
+   "criteria": "Came true if, by Feb 19, 2028, independent experts broadly agree an AI system clearly beats the best humans across most intellectual fields. Missed if no system is widely recognized as doing so."
   },
   {
    "id": "khosla-five-year-olds-20260304",
@@ -197,7 +205,8 @@
    "status": "pending",
    "t": 55,
    "url": "https://fortune.com/2026/03/04/why-wont-five-year-olds-have-to-work-as-adults-ai-vinod-khosla-openai/",
-   "why": "The end of work for a whole generation, with little evidence offered."
+   "why": "The end of work for a whole generation, with little evidence offered.",
+   "criteria": "Came true if, by Dec 31, 2039, when today's 5-year-olds are adults, most people that age are not looking for work because AI makes it unnecessary (for example, a collapse in young adults' labor force participation tied to AI). Missed if most are working or job-hunting."
   },
   {
    "id": "gates-cyberattacks-every-week-20261211",
@@ -219,7 +228,8 @@
    "status": "pending",
    "t": 70,
    "url": "https://newsweek.com/ai-leaders-make-their-2027-predictions-what-to-expect-12839404",
-   "why": "Certain and specific, but in line with current trends, so the evidence gap is modest."
+   "why": "Certain and specific, but in line with current trends, so the evidence gap is modest.",
+   "criteria": "Came true if, between Dec 11, 2026 and Dec 11, 2027, significant cyberattacks are publicly reported nearly every week and official or industry reports show attack levels clearly above 2026. Missed if they show no clear increase."
   },
   {
    "id": "altman-data-centers-2028-20260219",
@@ -241,7 +251,8 @@
    "status": "pending",
    "t": 75,
    "url": "https://fortune.com/2026/02/19/sam-altman-openai-ceo-ai-white-collar-jobs-ceo-executives/",
-   "why": "A sweeping and hard-to-measure claim on a short clock, hedged with \"could.\""
+   "why": "A sweeping and hard-to-measure claim on a short clock, hedged with \"could.\"",
+   "criteria": "Hard to measure. Came true if, by Dec 31, 2028, credible independent estimates find AI systems in data centers perform more cognitive work than all people combined. Missed if such estimates find they do not."
   },
   {
    "id": "zuckerberg-2026-change-work-20260128",
@@ -263,7 +274,8 @@
    "status": "pending",
    "t": 70,
    "url": "https://www.axios.com/2026/01/29/zuckerberg-ai-work-meta",
-   "why": "Said 2026 would be the year this happens; bold framing for a fairly modest claim."
+   "why": "Said 2026 would be the year this happens; bold framing for a fairly modest claim.",
+   "criteria": "Came true if credible surveys or reports covering 2026 show AI substantially changed how a large share of office work is done that year (for example, a majority of office workers using AI for core tasks). Missed if they show only modest change."
   },
   {
    "id": "lin-permanently-unemployable-20261115",
@@ -285,7 +297,8 @@
    "status": "pending",
    "t": 30,
    "url": "https://wccftech.com/anthropic-researcher-warns-ai-could-make-nearly-all-humans-permanently-unemployable-predicts-superhuman-ai-by-2027/",
-   "why": "About as sweeping as a claim gets, but with no firm date attached."
+   "why": "About as sweeping as a claim gets, but with no firm date attached.",
+   "criteria": "No deadline was given, so this can only come true, never miss. Came true if most people of working age cannot find work because AI does it better. Reviewed once a year."
   }
  ]
 }
