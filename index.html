@@ -36,8 +36,6 @@ button,.btn{font:600 15px Inter,sans-serif;min-height:44px;padding:0 18px;border
 button.solid,.btn.solid{background:var(--ink);color:var(--bg)}
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 button:disabled{opacity:.5;cursor:default}
-.ticker{background:var(--ink);color:var(--bg);font-size:14px;padding-block:10px}
-.ticker .wrap{display:flex;flex-wrap:wrap;gap:6px 28px}.ticker b{color:#FF7A59}
 .hero{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px;align-items:end}
 @media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
 .hero h1{font-size:clamp(40px,6.4vw,76px);letter-spacing:-1px}
@@ -101,7 +99,6 @@ textarea{min-height:120px;resize:vertical}
 <a class="logo" href="#top">HYPE<span>/</span>INDEX</a>
 <nav aria-label="Main"><a href="#leaderboard">Leaderboard</a><a href="#takes">Hot takes</a><a href="#submit">Submit a take</a><a href="#how">How we score</a></nav>
 </div></header>
-<div class="ticker band"><div class="wrap" id="ticker"><span>Loading the latest claims…</span></div></div>
 
 <section class="band" id="top"><div class="wrap hero">
 <div>
@@ -187,7 +184,6 @@ function render(){
   const week=takes.filter(t=>daysAgo(t.posted)<=7).sort((a,b)=>b.hype-a.hype);
   const resolved=takes.filter(t=>t.status==='hit'||t.status==='missed');
   const top=week[0]||takes.slice().sort((a,b)=>b.hype-a.hype)[0];
-  $('#ticker').innerHTML=takes.length?[`<span><b>LIVE</b> ${takes.length} predictions tracked</span>`,...takes.slice().sort((a,b)=>b.hype-a.hype).slice(0,2).map(t=>`<span>"${esc(t.quote.slice(0,60))}${t.quote.length>60?'…':''}" — ${Math.round(t.hype)}</span>`),`<span>Resolved: ${resolved.length} · came true: ${resolved.filter(t=>t.status==='hit').length}</span>`].join(''):'<span>No claims yet.</span>';
   $('#spot').innerHTML=top?`<p class="small" style="margin:0;font-weight:700">${week[0]?'Hype of the week':'Highest hype this year'}</p><div class="num">${Math.round(top.hype)}</div><q>${esc(top.quote)}</q><p class="small" style="margin:10px 0 0">— ${esc(top.expert)}${top.role?', '+esc(top.role):''}</p>`:'';
   $('#board').innerHTML=ex.length?`<div class="scroll"><table class="stack"><thead><tr><th>Rank</th><th>Expert</th><th>Wildest claim</th><th class="r">Avg hype</th><th class="r">Hit rate</th><th class="r">Claims</th></tr></thead><tbody>${ex.slice(0,50).map((e,i)=>`<tr><td class="rank">${i+1}</td><td><button class="who" data-x="${esc(e.name)}">${esc(e.name)}</button><div class="small">${esc(e.role)}</div></td><td>"${esc(e.top.quote)}"<div><span class="tag inc">${esc(INC[e.top.incentive]||INC.unknown)}</span></div></td><td class="r"><span class="pill ${e.avg>=85?'hot':''}">${e.avg}</span></td><td class="r">${esc(e.rate)}</td><td class="r">${e.count}</td></tr>`).join('')}</tbody></table></div>`:emptyState('No one on the board for this time range','Try "All time".');
   const sorted=list.slice().sort(sort==='new'?(a,b)=>(b.posted||'').localeCompare(a.posted||''):sort==='due'?(a,b)=>(a.due||'9999').localeCompare(b.due||'9999'):(a,b)=>b.hype-a.hype);
@@ -218,7 +214,7 @@ fetch('data/takes.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
   takes=(d.takes||[]).filter(t=>t&&t.quote&&t.expert).map(t=>({...t,hype:+t.hype||0}));
   if(d.updated){const u=new Date(d.updated);if(!isNaN(u))$('#updated').textContent='Last update: '+u.toLocaleDateString(undefined,{month:'short',day:'numeric',year:'numeric'})+'.'}
   render();
-}).catch(()=>{$('#ticker').innerHTML='<span>Could not load the leaderboard right now. Try refreshing.</span>'});
+}).catch(()=>{$('#board').innerHTML=emptyState('Could not load the leaderboard right now','Try refreshing the page.')});
 }
 </script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "97093605c9b243f290a3b9c1f18573d7"}'></script><!-- End Cloudflare Web Analytics -->
