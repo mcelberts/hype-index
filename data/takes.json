@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-24T12:39:41Z",
+  "updated": "2026-12-25T11:00:00Z",
   "takes": [
+    {
+      "id": "musk-superintelligence-2027-20261224",
+      "expert": "Elon Musk",
+      "role": "CEO, Tesla and SpaceX; founder, xAI",
+      "quote": "Digital superintelligence will exceed almost all (maybe all) humans at everything in 2027.",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64440321/elon-musk-predicts-digital-super-intelligence-exceed-almost-all-humans",
+      "platform": "X",
+      "posted": "2026-12-24",
+      "due": "2027-12-31",
+      "criteria": "Came true if, by Dec 31, 2027, independent experts and tests broadly agree a public AI system outperforms nearly all humans at essentially every kind of task, digital and physical. Missed if credible end-of-2027 assessments still show skilled humans ahead of the best AI in major fields or everyday tasks.",
+      "status": "pending",
+      "incentive": "company",
+      "incentiveNote": "Founded xAI, which builds the Grok models",
+      "c": 85,
+      "t": 97,
+      "e": 88,
+      "r": 95,
+      "hype": 91,
+      "why": "Superintelligence beating nearly everyone at everything within about a year, stated with \"will\" and no evidence, softened only slightly by \"almost all.\"",
+      "source": "Benzinga, Dec 25, 2026 (quoting Musk's X post replying to a clip of Max Tegmark); also Malay Mail/AFP, Dec 25, 2026",
+      "addedBy": "daily-scan",
+      "createdAt": "2026-12-25T11:00:00Z"
+    },
     {
       "id": "musk-smarter-than-any-human-20260122",
       "addedBy": "foundational-scan",
