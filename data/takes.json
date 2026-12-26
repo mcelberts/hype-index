@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T11:00:00Z",
+  "updated": "2026-12-26T05:50:00Z",
   "takes": [
     {
       "id": "musk-superintelligence-2027-20261224",
@@ -322,6 +322,29 @@
       "url": "https://wccftech.com/anthropic-researcher-warns-ai-could-make-nearly-all-humans-permanently-unemployable-predicts-superhuman-ai-by-2027/",
       "why": "About as sweeping as a claim gets, but with no firm date attached.",
       "criteria": "No deadline was given, so this can only come true, never miss. Came true if most people of working age cannot find work because AI does it better. Reviewed once a year."
+    },
+    {
+      "id": "field-catastrophic-event-2027-20261223",
+      "expert": "Dylan Field",
+      "role": "Co-founder and CEO, Figma",
+      "quote": "…the risk of a temporary societal level catastrophic event … in 2027 is high.",
+      "url": "https://x.com/zoink/status/2135655311566643666",
+      "platform": "X",
+      "posted": "2026-12-23",
+      "due": "2027-12-31",
+      "criteria": "Came true if, by 2027-12-31, credible news reports or official investigations show that during 2027 a financial system, power grid or the internet stopped working for at least a day at societal scale (a whole country or millions of people), with AI a significant cause. Missed if no such AI-linked event happens in 2027.",
+      "status": "pending",
+      "incentive": "unknown",
+      "incentiveNote": "Figma CEO; Figma is a design software company, not a frontier AI lab.",
+      "c": 55,
+      "t": 75,
+      "e": 65,
+      "r": 60,
+      "hype": 64,
+      "why": "Calls a society-wide, multi-day AI-driven outage within a year a high risk and urges treating frontier AI as a \"superweapon\", though it is framed as a risk rather than a certainty and cites no concrete evidence; examples he gave were the \"financial system or power grid or internet stops working for a few days\".",
+      "source": "https://mashdigi.com/intl/en/figma-dylan-field-ai-disaster-2027/",
+      "addedBy": "daily-scan",
+      "createdAt": "2026-12-26T05:50:00Z"
     },
     {
       "id": "nanda-chain-of-thought-months-20261218",
