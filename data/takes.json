@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T05:50:00Z",
+  "updated": "2026-12-27T06:05:00Z",
   "takes": [
     {
       "id": "musk-superintelligence-2027-20261224",
@@ -299,6 +299,29 @@
       "url": "https://www.axios.com/2026/01/29/zuckerberg-ai-work-meta",
       "why": "Said 2026 would be the year this happens; bold framing for a fairly modest claim.",
       "criteria": "Came true if credible surveys or reports covering 2026 show AI substantially changed how a large share of office work is done that year (for example, a majority of office workers using AI for core tasks). Missed if they show only modest change."
+    },
+    {
+      "id": "hoffman-cybersecurity-apocalypse-20261223",
+      "expert": "Reid Hoffman",
+      "role": "LinkedIn co-founder; partner at Greylock",
+      "quote": "We're going to have a cybersecurity apocalypse slash hurricane, which has already started",
+      "url": "https://thenextweb.com/news/reid-hoffman-cybersecurity-apocalypse-open-weight-ai",
+      "platform": "Interview",
+      "posted": "2026-12-23",
+      "due": "2027-12-31",
+      "criteria": "Hard to measure. Came true if, by 31 Dec 2027, official or major industry reports (e.g. FBI IC3, CISA, Verizon DBIR, Europol) show a record, sharply higher level of cyberattacks in 2027 than in 2026, with AI tools (including open-weight models) credibly named as a main driver. Missed if 2027 attack levels stay roughly in line with the prior trend or no such reports tie a surge to AI.",
+      "status": "pending",
+      "incentive": "funding",
+      "incentiveNote": "Greylock partner, a venture investor in AI companies (Fortune).",
+      "c": 85,
+      "t": 60,
+      "e": 55,
+      "r": 60,
+      "hype": 66,
+      "why": "Uses apocalyptic, certain wording about a near-term AI-driven cyber crisis; the 2027 timing comes from his Council on Foreign Relations talk as reported and his 7 Dec remark that \"next year is going to be a cyber hurricane\", while the talk offered few hard numbers.",
+      "source": "https://thenextweb.com/news/reid-hoffman-cybersecurity-apocalypse-open-weight-ai",
+      "addedBy": "daily-scan",
+      "createdAt": "2026-12-27T06:05:00Z"
     },
     {
       "id": "lin-permanently-unemployable-20261115",
