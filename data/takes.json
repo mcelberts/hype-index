@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T06:05:00Z",
+  "updated": "2026-12-28T13:50:00Z",
   "takes": [
     {
       "id": "musk-superintelligence-2027-20261224",
@@ -115,6 +115,29 @@
       "url": "https://www.instagram.com/p/DVBrjjXjnyt/",
       "why": "A specific, near-term, large-scale job-loss call stated as belief rather than evidence.",
       "criteria": "Came true if, by Aug 25, 2027, official labor data or credible reporting attributes at least 2 million U.S. white-collar job losses to AI. Missed if documented AI-related losses stay below that."
+    },
+    {
+      "id": "gates-white-collar-four-years-20261212",
+      "expert": "Bill Gates",
+      "role": "Co-founder, Microsoft",
+      "quote": "This is what's looming. And I guarantee I'm right. And let's say I'm wrong by a factor of 2. And so say it's 4 years for white collar and 6 years for blue collar. That's an ultra different world.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/guarantee-im-bill-gates-warns-114500805.html",
+      "platform": "Interview",
+      "posted": "2026-12-12",
+      "due": "2030-12-12",
+      "criteria": "Hard to measure. Came true if, by 2030-12-12, official labor data (such as the US Bureau of Labor Statistics) and credible reports show AI has caused large-scale job losses in white-collar office work, e.g. employment in major office occupations like accounting, customer support and administrative work down at least 20% from 2026 levels with AI named as the main cause. Missed if office employment shows no such AI-driven drop by that date.",
+      "status": "pending",
+      "incentive": "unknown",
+      "incentiveNote": "",
+      "c": 90,
+      "t": 80,
+      "e": 65,
+      "r": 80,
+      "hype": 79,
+      "why": "He 'guarantees' a sweeping upheaval of office work within about 2 to 4 years (the 2-year baseline came from the interviewer's question, which he endorsed), a huge change on a short clock that current employment numbers don't yet show, as he himself admits.",
+      "source": "https://singjupost.com/bill-gates-interview-the-ai-risks-no-government-is-ready-for-transcript/ (transcript of The Economist's The Insider interview, posted Dec 12, 2026; interview date given as on or before that day)",
+      "addedBy": "daily-scan",
+      "createdAt": "2026-12-28T13:50:00Z"
     },
     {
       "id": "amodei-software-engineers-20260121",
