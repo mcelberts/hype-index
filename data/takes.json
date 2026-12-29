@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T13:50:00Z",
+  "updated": "2026-12-29T06:10:00Z",
   "takes": [
     {
       "id": "musk-superintelligence-2027-20261224",
@@ -414,6 +414,29 @@
       "source": "Raw Story, Dec 18, 2026 (quoting his X thread); also AI Weekly, Dec 19, 2026",
       "addedBy": "daily-scan",
       "createdAt": "2026-12-21T15:46:12Z"
+    },
+    {
+      "id": "hinton-chernobyl-2027-20261227",
+      "expert": "Geoffrey Hinton",
+      "role": "AI pioneer; Nobel laureate in physics",
+      "quote": "In 2027, we might have the equivalent of Chernobyl and hopefully that will wake people up",
+      "url": "https://dnyuz.com/2026/12/27/the-godfather-of-ai-says-the-industry-could-face-its-chernobyl-moment-in-2027/",
+      "platform": "Interview",
+      "posted": "2026-12-27",
+      "due": "2027-12-31",
+      "criteria": "Hard to measure. Came true if, by 31 Dec 2027, credible news reports or official investigations show that during 2027 an AI-caused or AI-enabled incident caused large-scale real-world harm (for example a major power, financial or infrastructure failure affecting millions of people, or loss of life) and was widely described as a turning point for AI regulation. Missed if no AI-linked incident of that scale happens in 2027.",
+      "status": "pending",
+      "incentive": "unknown",
+      "incentiveNote": "",
+      "c": 40,
+      "t": 70,
+      "e": 60,
+      "r": 75,
+      "hype": 59,
+      "why": "Predicts a Chernobyl-scale AI disaster within about a year on national TV (ABC's This Week), but hedges with \"might\" and points to warning signs rather than evidence that such an event is imminent.",
+      "source": "https://dnyuz.com/2026/12/27/the-godfather-of-ai-says-the-industry-could-face-its-chernobyl-moment-in-2027/ (Business Insider, republished); also https://abcnews.com/politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
+      "addedBy": "daily-scan",
+      "createdAt": "2026-12-29T06:10:00Z"
     }
   ]
 }
