@@ -134,7 +134,7 @@ textarea{min-height:120px;resize:vertical}
 <div><span class="pct">30%</span><p><b>Timeline</b></p><p class="small">A huge change in a short window scores higher.</p></div>
 <div><span class="pct">25%</span><p><b>Evidence gap</b></p><p class="small">How far the claim runs past any data it cites.</p></div>
 <div><span class="pct">15%</span><p><b>Reach</b></p><p class="small">Louder claims, seen by more people, count more.</p></div>
-<div><span class="pct">Hit rate</span><p><b>The receipts</b></p><p class="small">Each prediction is judged against a test written down when it goes on the board. Hit rate is the share of judged predictions that came true; pending ones don't count.</p></div>
+<div><span class="pct">Hit rate</span><p><b>The results</b></p><p class="small">Each prediction is judged against a test written down when it goes on the board. Hit rate is the share of judged predictions that came true; pending ones don't count.</p></div>
 </div></section>
 
 <footer class="band" style="border-top:3px solid var(--ink)"><div class="wrap bar small">
@@ -161,7 +161,7 @@ function experts(list){
     const all=takes.filter(t=>t.expert===e.name);
     const hits=all.filter(t=>t.status==='hit').length,miss=all.filter(t=>t.status==='missed').length;
     const top=e.takes.slice().sort((a,b)=>b.hype-a.hype)[0];
-    return{...e,avg:Math.round(e.takes.reduce((s,t)=>s+(t.hype||0),0)/e.takes.length),top,hits,miss,rate:hits+miss?Math.round(100*hits/(hits+miss))+'%':'No receipts yet',count:all.length};
+    return{...e,avg:Math.round(e.takes.reduce((s,t)=>s+(t.hype||0),0)/e.takes.length),top,hits,miss,rate:hits+miss?Math.round(100*hits/(hits+miss))+'%':'No results yet',count:all.length};
   }).sort((a,b)=>b.avg-a.avg);
 }
 function meters(t){return '<div class="meters">'+[['Certainty',t.c],['Timeline',t.t],['Evidence gap',t.e],['Reach',t.r]].map(([l,v])=>`<div class="m">${l} ${Math.round(v||0)}<div><i style="width:${Math.max(0,Math.min(100,+v||0))}%"></i></div></div>`).join('')+'</div>'}
@@ -198,7 +198,7 @@ function renderProfile(){
   const e=experts(all)[0];
   const avg=k=>Math.round(all.reduce((s,t)=>s+(+t[k]||0),0)/all.length);
   el.innerHTML=`<div class="profile" id="p"><div class="bar"><div><h2 style="font-size:clamp(30px,4vw,44px)">${esc(e.name)}</h2><p class="small" style="margin:6px 0 0">${esc(e.role)}</p></div><button id="pclose">Close</button></div>
-<div class="stats"><div class="stat">Avg hype<b style="color:var(--red)">${e.avg}</b></div><div class="stat">Hit rate<b>${esc(e.rate==='No receipts yet'?'—':e.rate)}</b></div><div class="stat">Claims tracked<b>${all.length}</b></div><div class="stat">Came true<b>${e.hits}</b></div></div>
+<div class="stats"><div class="stat">Avg hype<b style="color:var(--red)">${e.avg}</b></div><div class="stat">Hit rate<b>${esc(e.rate==='No results yet'?'—':e.rate)}</b></div><div class="stat">Claims tracked<b>${all.length}</b></div><div class="stat">Came true<b>${e.hits}</b></div></div>
 ${meters({c:avg('c'),t:avg('t'),e:avg('e'),r:avg('r')})}
 <h3 style="font-size:24px;margin-top:24px">The receipts</h3>
 ${all.slice().sort((a,b)=>(b.posted||'').localeCompare(a.posted||'')).map(t=>{const u=safeUrl(t.url);return`<div class="receipt"><span class="small" style="width:110px">${esc(fmt(t.posted))}</span><q>${esc(t.quote)}</q><span class="pill ${t.hype>=85?'hot':''}">${Math.round(t.hype)}</span>${statusChip(t)}${u?`<a href="${esc(u)}" target="_blank" rel="noopener">Source</a>`:''}</div>`}).join('')}</div>`;
