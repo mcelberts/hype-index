@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T06:10:00Z",
+  "updated": "2026-12-30T06:20:00Z",
   "takes": [
     {
       "id": "musk-superintelligence-2027-20261224",
@@ -184,6 +184,29 @@
       "url": "https://fortune.com/2026/03/06/vinod-khosla-predicts-80-percent-of-jobs-done-by-ai-15-trillion-of-gdp-going-away/",
       "why": "A precise, sweeping share of all jobs, stated with certainty four years out.",
       "criteria": "Came true if, by Dec 31, 2030, credible independent studies find AI capable of doing at least 80% of jobs (capability, not adoption). Missed if such studies put the share clearly lower."
+    },
+    {
+      "id": "suleyman-disaster-pause-2027-20261229",
+      "expert": "Mustafa Suleyman",
+      "role": "CEO, Microsoft AI",
+      "quote": "[A disaster in 2027 will be] the final straw for an angry and afraid public [and push world leaders to agree a pause on AI]. … It should not take a disaster to make us act, but I fear it's the only thing that will",
+      "url": "https://x.com/mustafasuleyman/article/2137942334503370810",
+      "platform": "X",
+      "posted": "2026-12-29",
+      "due": "2027-12-31",
+      "criteria": "Came true if, by 2027-12-31, credible reports show that after an AI-linked disaster in 2027, world leaders including both the US and China formally agreed to pause or cap frontier AI development. Missed if no such agreement between the US and China is in place by that date.",
+      "status": "pending",
+      "incentive": "company",
+      "incentiveNote": "Runs Microsoft's AI division",
+      "c": 70,
+      "t": 80,
+      "e": 70,
+      "r": 75,
+      "hype": 74,
+      "why": "Predicts a disaster and a US-China pause on AI within a year, hedged with \"I fear\" and citing no evidence that such a deal is near; the bracketed words are reporters' paraphrase of his post, from his \"15 Predictions for AI in 2027\" on X.",
+      "source": "Benzinga, Dec 30, 2026 (https://www.benzinga.com/markets/tech/26/12/64497203/microsoft-ai-ceo-predicts-disaster-will-force-world-leaders-to-pause-ai); Sulat, Dec 30, 2026",
+      "addedBy": "daily-scan",
+      "createdAt": "2026-12-30T06:20:00Z"
     },
     {
       "id": "clark-10x-next-year-20261218",
