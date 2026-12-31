@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T06:20:00Z",
+  "updated": "2026-12-31T06:10:00Z",
   "takes": [
     {
       "id": "musk-superintelligence-2027-20261224",
@@ -138,6 +138,29 @@
       "source": "https://singjupost.com/bill-gates-interview-the-ai-risks-no-government-is-ready-for-transcript/ (transcript of The Economist's The Insider interview, posted Dec 12, 2026; interview date given as on or before that day)",
       "addedBy": "daily-scan",
       "createdAt": "2026-12-28T13:50:00Z"
+    },
+    {
+      "id": "toews-misaligned-ai-deaths-20261230",
+      "expert": "Rob Toews",
+      "role": "Partner, Radical Ventures; Forbes AI columnist",
+      "quote": "The actions of a misaligned frontier AI system will directly lead to the deaths of hundreds of humans.",
+      "url": "https://www.forbes.com/sites/robtoews/2026/12/30/10-ai-predictions-for-2027/",
+      "platform": "News article",
+      "posted": "2026-12-30",
+      "due": "2027-12-31",
+      "criteria": "Came true if, by 2027-12-31, credible reports or an official investigation attribute at least 200 human deaths directly to actions a frontier AI system took against its developers' intent. Missed if no such event with that many deaths is credibly documented by that date.",
+      "status": "pending",
+      "incentive": "funding",
+      "incentiveNote": "Partner on the investment team at Radical Ventures, an AI-focused venture firm (BetaKit, 2021)",
+      "c": 90,
+      "t": 80,
+      "e": 80,
+      "r": 55,
+      "hype": 79,
+      "why": "Says flatly that a rogue AI will kill hundreds of people within a year, far beyond any harm documented so far; it is one of his \"10 AI Predictions For 2027\" in Forbes.",
+      "source": "Forbes, Dec 30, 2026 (Rob Toews, \"10 AI Predictions For 2027\")",
+      "addedBy": "daily-scan",
+      "createdAt": "2026-12-31T06:10:00Z"
     },
     {
       "id": "amodei-software-engineers-20260121",
