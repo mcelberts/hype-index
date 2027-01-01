@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T06:10:00Z",
+  "updated": "2027-01-01T06:30:00Z",
   "takes": [
     {
       "id": "musk-superintelligence-2027-20261224",
@@ -41,11 +41,13 @@
       "r": 95,
       "role": "CEO, Tesla and SpaceX; founder, xAI",
       "source": "Decrypt, Jan 22, 2026 (World Economic Forum, Davos)",
-      "status": "pending",
+      "status": "missed",
       "t": 98,
       "url": "https://decrypt.co/355532/elon-musk-predicts-ai-outpace-human-intelligence-this-year",
       "why": "A world-changing leap inside eleven months, said on the biggest stage, softened only by \"might.\"",
-      "criteria": "Came true if, by Dec 31, 2026, independent experts broadly agree a public AI system beats the best human in essentially every field. Missed if credible year-end assessments still show top human experts ahead in major fields."
+      "criteria": "Came true if, by Dec 31, 2026, independent experts broadly agree a public AI system beats the best human in essentially every field. Missed if credible year-end assessments still show top human experts ahead in major fields.",
+      "resolvedOn": "2027-01-01",
+      "resolutionNote": "Missed test met: no independent consensus emerged that any AI beat the best humans in every field; ARC Prize's Dec 4, 2026 report left its ARC-AGI-3 grand prize unclaimed, and Musk himself posted on Dec 25, 2026 that superintelligence would surpass nearly all humans in 2027 (TheStreet/Yahoo Finance, Dec 27, 2026)."
     },
     {
       "id": "suleyman-white-collar-18-months-20260213",
